@@ -1,0 +1,1 @@
+-- Initial schema placeholder. Run `prisma migrate dev` to regenerate provider-specific SQL.
